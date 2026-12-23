@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Terminal View",
+  "version": "0.1.0",
+  "description": "YouTubeをサムネイルなしの端末風リストで表示します。",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-terminal-view@example.com"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["terminal.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
